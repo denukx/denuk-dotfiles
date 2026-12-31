@@ -1,0 +1,44 @@
+*{
+	font-family: "JetBrainsMono Nerd Font";
+	font-size: 12px;
+	color: #ffffff;
+	border: none;
+}
+
+window#waybar {
+	background: transparent;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+	padding: 4px 10px;
+}
+
+label{
+	padding:0 7px;
+}
+
+#workspaces button {
+	background: transparent;
+}
+
+#workspaces button.active {
+	background: #333333;
+	border-radius: 6px;
+}
+
+menu {
+	background-color: rgba(0,0,0,0.2);
+	border-radius: 10px;
+	border: 1px solid #333333;
+}
+
+menuitem {
+	padding:6px 12px;
+}
+
+menuitem:hover {
+	background-color: rgba(255,255,255,0.1);
+}
+

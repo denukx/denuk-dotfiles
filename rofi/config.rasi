@@ -1,0 +1,67 @@
+@theme "/dev/null"
+
+configuration {
+	modi: "drun";
+	show-icons: true;
+	font: "Sans 12";
+}
+
+* {
+	background-color: transparent;
+	text-color: #ffffff;
+}
+
+window {
+	width: 35%;
+	background-color: #000000cc;
+	border: 1px;
+	border-color: #333333;
+	border-radius: 12px;
+	padding: 15px;
+}
+
+element normal.normal,
+element alternate.normal {
+	background-color: transparent;
+	text-color: #ffffff;
+}
+
+element selected.normal {
+	background-color: #333333;
+	text-color: #ffffff;
+}
+
+element-text, element-icon {
+	background-color: transparent;
+	text-color: inherit;
+}
+
+inputbar {
+	padding: 10px;
+	children: [entry];
+}
+
+entry {
+	placeholder: "Search...";
+}
+
+listview {
+	lines: 8;
+	fixed-height: false;
+	spacing: 5px;
+}
+
+element {
+	padding: 8px;
+	spacing: 10px;
+	border-radius: 6px;
+}
+
+element-icon{
+	size: 24px;
+}
+
+element-text {
+	vertical-align: 0.5;
+}
+

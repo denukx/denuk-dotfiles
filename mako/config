@@ -1,0 +1,16 @@
+default-timeout=5000
+ignore-timeout=1
+
+background-color=#00000020
+text-color=#ffffff
+border-color=#ffffff40
+border-size=1
+border-radius=12
+
+font=Noto Sans 11
+width=260
+height=260
+padding=12
+margin=10
+
+anchor=top-right
