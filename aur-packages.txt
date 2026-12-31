@@ -1,0 +1,4 @@
+bibata-cursor-theme
+blesh
+waypaper
+yay
